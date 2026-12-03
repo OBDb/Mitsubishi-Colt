@@ -1,0 +1,10 @@
+command_id: 7E0.7E8.2143
+test_cases:
+- expected_values:
+    COLT_O_E_P_C_O_O_P_1: 0
+    COLT_O_E_P_C_O_O_P_2: 4.5
+  response: 7E8046143002D
+- expected_values:
+    COLT_O_E_P_C_O_O_P_1: 0
+    COLT_O_E_P_C_O_O_P_2: 13.7
+  response: '7E80461430089'

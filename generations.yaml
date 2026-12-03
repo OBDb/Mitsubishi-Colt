@@ -1,0 +1,16 @@
+references:
+  - "https://en.wikipedia.org/wiki/Mitsubishi_Colt"
+
+generations:
+  - name: "Sixth Generation (Z30)"
+    start_year: 2002
+    end_year: 2012
+    description: "Supermini developed with the smart forfour, with 4A9 gasoline engines and a turbocharged Ralliart."
+  - name: "Seventh Generation (Mirage)"
+    start_year: 2012
+    end_year: 2019
+    description: "Subcompact sold as the Colt in some markets, a rebadged Mirage."
+  - name: "Eighth Generation"
+    start_year: 2023
+    end_year: null
+    description: "Supermini built with the Renault Clio, with gasoline and full hybrid engines."

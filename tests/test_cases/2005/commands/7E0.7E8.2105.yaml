@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.2105
+test_cases:
+- expected_values:
+    COLT_MPI_IGN_ADVANCE: -10
+    COLT_MPI_INJECTOR_DRIVE_TIME: 0
+  response: 7E80461050A00
+- expected_values:
+    COLT_MPI_IGN_ADVANCE: 20
+    COLT_MPI_INJECTOR_DRIVE_TIME: 14.75
+  response: 7E8046105283B
+- expected_values:
+    COLT_MPI_IGN_ADVANCE: 61
+    COLT_MPI_INJECTOR_DRIVE_TIME: 0
+  response: '7E80461055100'
