@@ -1,0 +1,8 @@
+command_id: 7E0.0111
+test_cases:
+- expected_values:
+    TP: 1.96078
+  response: '7E803411105'
+- expected_values:
+    TP: 86.27451
+  response: 7E8034111DC

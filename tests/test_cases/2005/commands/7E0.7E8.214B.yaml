@@ -1,0 +1,26 @@
+command_id: 7E0.7E8.214B
+test_cases:
+- expected_values:
+    COLT_EP_P_C_O: 0
+    COLT_OE_PE_P_C: -128
+  response: 7E806614B00001FE0
+- expected_values:
+    COLT_EP_P_C_O: 18.9
+    COLT_OE_PE_P_C: -7
+  response: 7E806614B79BD0EFF
+- expected_values:
+    COLT_EP_P_C_O: 25.5
+    COLT_OE_PE_P_C: -6
+  response: 7E806614B7AFF0C9E
+- expected_values:
+    COLT_EP_P_C_O: 11.5
+    COLT_OE_PE_P_C: -5
+  response: 7E806614B7B730F00
+- expected_values:
+    COLT_EP_P_C_O: 10.1
+    COLT_OE_PE_P_C: -2
+  response: 7E806614B7E6505C3
+- expected_values:
+    COLT_EP_P_C_O: 16.7
+    COLT_OE_PE_P_C: 20
+  response: 7E806614B94A70E32

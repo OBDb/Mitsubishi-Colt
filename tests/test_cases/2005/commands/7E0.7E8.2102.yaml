@@ -1,0 +1,27 @@
+command_id: 7E0.7E8.2102
+test_cases:
+- expected_values:
+    COLT_7E0_2102_B0_RAW: 44
+    COLT_7E0_2102_B1_RAW: 21
+    COLT_7E0_2102_B2_RAW: 60
+  response: 7E80561022C153C
+- expected_values:
+    COLT_7E0_2102_B0_RAW: 120
+    COLT_7E0_2102_B1_RAW: 30
+    COLT_7E0_2102_B2_RAW: 16
+  response: 7E8056102781E10
+- expected_values:
+    COLT_7E0_2102_B0_RAW: 149
+    COLT_7E0_2102_B1_RAW: 41
+    COLT_7E0_2102_B2_RAW: 199
+  response: 7E80561029529C7
+- expected_values:
+    COLT_7E0_2102_B0_RAW: 187
+    COLT_7E0_2102_B1_RAW: 167
+    COLT_7E0_2102_B2_RAW: 59
+  response: 7E8056102BBA73B
+- expected_values:
+    COLT_7E0_2102_B0_RAW: 190
+    COLT_7E0_2102_B1_RAW: 52
+    COLT_7E0_2102_B2_RAW: 43
+  response: 7E8056102BE342B

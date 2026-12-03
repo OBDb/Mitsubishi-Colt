@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.2147
+test_cases:
+- expected_values:
+    COLT_EGR_VALVE_DUTY: 14.9036
+  response: '7E80461470026'
+- expected_values:
+    COLT_EGR_VALVE_DUTY: 51.7704
+  response: '7E80461470084'

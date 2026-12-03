@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.214C
+test_cases:
+- expected_values:
+    COLT_FUEL_RAIL_PRES: 35824.88
+  response: 7E806614C0EF70000
+- expected_values:
+    COLT_FUEL_RAIL_PRES: 36985.2
+  response: 7E806614C0EFF0000
+- expected_values:
+    COLT_FUEL_RAIL_PRES: 0
+  response: 7E806614C0F000000

@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.2103
+test_cases:
+- expected_values:
+    COLT_MPI_MANIFOLD_PRES: 0
+  response: '7E80461030000'
+- expected_values:
+    COLT_MPI_MANIFOLD_PRES: 11.0957
+  response: '7E80461031631'
+- expected_values:
+    COLT_MPI_MANIFOLD_PRES: 23.59375
+  response: 7E80461032F30
